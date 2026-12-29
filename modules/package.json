@@ -1,0 +1,8 @@
+{
+  "name": "deepinking-chat-modules",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test tests/modules.test.mjs", "demo": "node examples/chat.mjs" }
+}

@@ -12,4 +12,16 @@ DeepInking 是一款第三方 AI 聊天客户端，提供 Android 版和网页�
 
 使用个人 API 时，额度和费用由所选服务商决定。DeepInking 不是 DeepSeek 官方应用，不会改变官方应用的使用限额。Android 版和网页版的功能可能有所不同。
 
-本仓库提供产品说明和[版本记录](HISTORY.md)，不包含应用源码。最早的 Android 构建记录为 2026 年 11 月 25 日。
+## 开源模块
+
+[modules](modules/) 包含从客户端提取的 TypeScript 模块，分别处理聊天气泡拆分、公式气泡解析、绘图请求识别和媒体格式检测。使用 Node.js 24 即可运行，不需要 API Key 或第三方依赖。
+
+```sh
+cd modules
+npm run demo
+npm test
+```
+
+[MIT 许可](modules/LICENSE) 适用于 `modules/` 下的代码、示例、测试和说明，不包括完整客户端、服务端或品牌资源。上游声明见 [LICENSE.upstream](modules/LICENSE.upstream)。
+
+[版本记录](HISTORY.md) 从 2026 年 11 月 25 日的 Android 调试版开始，包含测试和正式构建。
