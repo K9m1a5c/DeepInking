@@ -1,0 +1,8 @@
+{
+  "name": "deepinking-document-reader",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test tests/reader.test.mjs", "demo": "node examples/reader.mjs" }
+}
