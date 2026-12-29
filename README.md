@@ -14,10 +14,20 @@ DeepInking 是一款第三方 AI 聊天客户端，提供 Android 版和网页�
 
 ## 开源模块
 
-[modules](modules/) 包含从客户端提取的 TypeScript 模块，分别处理聊天气泡拆分、公式气泡解析、绘图请求识别和媒体格式检测。使用 Node.js 24 即可运行，不需要 API Key 或第三方依赖。
+两个模块可分别在 Node.js 24 下运行，不需要 API Key。
+
+| 模块 | 功能 | 示例 |
+| --- | --- | --- |
+| [世界书引擎](modules/worldbook/) | 递归匹配、上下文预算、持续与冷却、角色卡 JSON 转换、多人对白识别 | [对比开关递归时选中的设定](modules/worldbook/examples/harbour.mjs) |
+| [聊天工具](modules/) | 聊天气泡拆分、公式气泡解析、绘图请求识别、媒体格式检测 | [拆分回复与识别绘图请求](modules/examples/chat.mjs) |
 
 ```sh
 cd modules
+npm run demo
+npm test
+
+cd worldbook
+npm ci --ignore-scripts
 npm run demo
 npm test
 ```
