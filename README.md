@@ -18,6 +18,7 @@ DeepInking 是一款第三方 AI 聊天客户端，提供 Android 版和网页�
 
 | 模块 | 功能 | 示例 |
 | --- | --- | --- |
+| [自主浏览](modules/autonomous-browsing/) | 选页、沿链接阅读、书签续读和来源引用 | [从码头公告找到潮汐表](modules/autonomous-browsing/examples/browse.mjs) |
 | [长文档定位](modules/document-reader/) | 中英文章节目录、跨空白搜索、原文高亮坐标 | [在不同章节查找同一航标](modules/document-reader/examples/reader.mjs) |
 | [世界书引擎](modules/worldbook/) | 递归匹配、上下文预算、持续与冷却、角色卡 JSON 转换、多人对白识别 | [对比开关递归时选中的设定](modules/worldbook/examples/harbour.mjs) |
 | [聊天工具](modules/) | 聊天气泡拆分、公式气泡解析、绘图请求识别、媒体格式检测 | [拆分回复与识别绘图请求](modules/examples/chat.mjs) |
@@ -27,7 +28,11 @@ cd modules
 npm run demo
 npm test
 
-cd document-reader
+cd autonomous-browsing
+npm run demo
+npm test
+
+cd ../document-reader
 npm run demo
 npm test
 

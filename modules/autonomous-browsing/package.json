@@ -1,0 +1,8 @@
+{
+  "name": "deepinking-autonomous-browsing",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test tests/browse.test.mjs", "demo": "node examples/browse.mjs" }
+}
